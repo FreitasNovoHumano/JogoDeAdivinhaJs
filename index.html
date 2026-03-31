@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Jogo de Adivinhação</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Container principal do jogo -->
+  <div class="container">
+    <h1>🎯 Jogo de Adivinhação</h1>
+
+    <!-- Seleção de dificuldade -->
+    <select id="difficulty">
+      <option value="50">Fácil (0-50)</option>
+      <option value="100" selected>Médio (0-100)</option>
+      <option value="1000">Difícil (0-1000)</option>
+    </select>
+
+    <!-- Mensagem de boas-vindas -->
+<p id="welcomeMessage"></p>
+
+<!-- Configuração de faixa personalizada -->
+<div>
+  <input type="number" id="minRange" placeholder="Mínimo (ex: 0)">
+  <input type="number" id="maxRange" placeholder="Máximo (ex: 100)">
+  <button id="applyRange">Aplicar faixa</button>
+</div>
+
+    <!-- Campo de entrada -->
+    <input type="number" id="inputNumber" placeholder="Seu palpite">
+
+    <!-- Botões -->
+    <button id="guessButton">Tentar</button>
+    <button id="resetButton">Reiniciar</button>
+
+    <!-- Feedback ao usuário -->
+    <p id="feedback"></p>
+
+    <!-- Tentativas -->
+    <p id="attempts"></p>
+
+    <!-- Histórico -->
+    <p id="history"></p>
+
+    <!-- Melhor score -->
+    <p id="bestScore"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
